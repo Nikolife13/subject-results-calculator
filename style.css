@@ -1,0 +1,298 @@
+/* Reset default styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Main page styling */
+body {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Container for the entire app */
+.container {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 800px;
+  overflow: hidden;
+}
+
+/* Header section with gradient background */
+header {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  font-weight: 300;
+}
+
+/* Content area padding */
+.content {
+  padding: 30px;
+}
+
+/* Each step in the process */
+.step {
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Step headings */
+h2 {
+  color: #2575fc;
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+/* Input group styling */
+.input-group {
+  margin-bottom: 20px;
+}
+
+/* Form labels */
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e1e5ee;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+}
+
+/* Focus state for inputs */
+input:focus {
+  border-color: #2575fc;
+  outline: none;
+}
+
+button {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: inline-block;
+  font-family: "Roboto", sans-serif;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(37, 117, 252, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#subjects-container {
+  margin-top: 20px;
+}
+
+/* Individual subject input row */
+.subject-input {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Subject label in input row */
+.subject-label {
+  min-width: 120px;
+  font-weight: 500;
+  color: #555;
+}
+
+/* Input field in subject row */
+.subject-input input {
+  flex-grow: 1;
+  margin: 0 10px;
+}
+
+.results {
+  display: none;
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Results heading */
+.results h2 {
+  color: #2575fc;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* Table for displaying results */
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+/* Table header and cell styling */
+.results-table th,
+.results-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #e1e5ee;
+  font-weight: 400;
+}
+
+/* Table header styling */
+.results-table th {
+  background-color: #eef2ff;
+  color: #2575fc;
+  font-weight: 500;
+}
+
+/* Table row hover effect */
+.results-table tr:hover {
+  background-color: #f5f7ff;
+}
+
+/* Grade color coding */
+.grade-A {
+  color: #2ecc71;
+  font-weight: 500;
+}
+.grade-B {
+  color: #3498db;
+  font-weight: 500;
+}
+.grade-C {
+  color: #f39c12;
+  font-weight: 500;
+}
+.grade-D {
+  color: #e67e22;
+  font-weight: 500;
+}
+.grade-F {
+  color: #e74c3c;
+  font-weight: 500;
+}
+
+/* Average display container */
+.average-container {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+  color: white;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* Average container heading */
+.average-container h3 {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Large average value display */
+.average-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+/* Average grade text */
+#average-grade {
+  font-weight: 500;
+}
+
+/* Reset button styling */
+.reset-btn {
+  background: white;
+  color: #2575fc;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.reset-btn:hover {
+  background: #f8f9fa;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  display: none;
+  font-weight: 400;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .container {
+    border-radius: 0;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .subject-input {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .subject-label {
+    margin-bottom: 5px;
+  }
+
+  .subject-input input {
+    width: 100%;
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+}
